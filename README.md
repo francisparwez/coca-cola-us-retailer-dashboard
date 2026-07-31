@@ -6,6 +6,10 @@ This project demonstrates how Excel can be used to transform raw transactional s
 
 ---
 
+## Dashboard Preview (So Far)
+
+![Dashboard](dashboard-preview.png)
+
 ## Project Overview
 
 The dashboard provides insights into:
@@ -21,6 +25,41 @@ The dashboard provides insights into:
 - Regional Performance
 
 Users can filter the dashboard dynamically using slicers.
+
+---
+
+## Key Performance Indicators (KPIs)
+
+The dashboard summarizes the following business metrics:
+
+- Total Sales
+- Total Units Sold
+- Average Price per Unit
+- Total Operating Profit
+- Average Operating Margin
+
+---
+
+## Business Questions
+
+This dashboard is designed to answer questions such as:
+
+- Which beverage brand generates the highest sales?
+- Which retailer contributes the most revenue?
+- Which region has the highest operating profit?
+- How do sales change over time?
+- Which products have the highest operating margins?
+- How do sales differ between states and cities?
+
+---
+
+## Project Objectives
+
+- Transform raw transactional data into a clean reporting dataset.
+- Build interactive Pivot Tables and Pivot Charts.
+- Design an executive dashboard for business users.
+- Enable interactive filtering using Excel Slicers.
+- Present sales and profitability insights in a clear visual format.
 
 ---
 
@@ -90,14 +129,35 @@ The dataset contains retailer transaction data including:
 📁 Coca-Cola-Sales-Dashboard
 │
 ├── coca-cola-us-retailer.xlsx
+├── dashboard-preview.png
 └── README.md
 ```
+
+---
+
+## Development Progress
+
+### Stage 1 — Dataset Import
+- Imported the raw Coca-Cola retailer dataset into Excel.
+- Converted the data into an Excel Table for easier analysis.
+
+---
+
+### Stage 2 — Dashboard Layout
+- Created a dedicated **Dashboard** worksheet.
+- Removed worksheet gridlines for a cleaner presentation.
+- Designed the dashboard canvas using shapes.
+- Added a left navigation panel for slicers.
+- Created a dashboard header.
+- Added KPI card placeholders for key business metrics.
 
 ---
 
 ## Project Status
 
 ✅ Dataset Imported
+
+✅ Dashboard Layout Created
 
 ⬜ Data Cleaning
 
@@ -109,7 +169,7 @@ The dataset contains retailer transaction data including:
 
 ⬜ Configure Slicers
 
-⬜ Design Dashboard
+⬜ Dashboard Formatting
 
 ⬜ Final Testing
 
