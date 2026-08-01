@@ -144,12 +144,15 @@ The dataset contains retailer transaction data including:
 ---
 
 ### Stage 2 — Dashboard Layout
+
 - Created a dedicated **Dashboard** worksheet.
 - Removed worksheet gridlines for a cleaner presentation.
 - Designed the dashboard canvas using shapes.
-- Added a left navigation panel for slicers.
-- Created a dashboard header.
-- Added KPI card placeholders for key business metrics.
+- Added a left navigation panel for interactive slicers.
+- Designed the dashboard header with the project title and subtitle.
+- Added KPI card placeholders for business metrics.
+- Created report sections for **Sales by Beverage Brand** and **Sales by Retailer**.
+- Applied a consistent dashboard colour palette using Coca-Cola themed colours.
 
 ---
 
