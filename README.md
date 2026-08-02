@@ -150,45 +150,30 @@ The dataset contains retailer transaction data including:
 - Designed the dashboard canvas using shapes.
 - Added a left navigation panel for interactive slicers.
 - Designed the dashboard header with the project title and subtitle.
-- Added KPI card placeholders for key business metrics.
-- Created report sections for:
-  - Sales by Beverage Brand
-  - Sales by Retailer
-  - Sales & Operating Margin by Quarter
-- Added Coca-Cola and USA branding elements.
-- Applied a consistent dashboard color palette throughout the report.
+- Added KPI card placeholders for business metrics.
+- Created report sections for **Sales by Beverage Brand** and **Sales by Retailer**.
+- Applied a consistent dashboard colour palette using Coca-Cola themed colours.
 
 ---
 
 ## Project Status
 
-### ✅ Step 1 — Dashboard Structure
+✅ Dataset Imported
 
-- Dashboard layout
-- Branding
-- Report sections
-- KPI placeholders
+✅ Dashboard Layout Created
 
-### ⬜ Step 2 — Data Analysis
+⬜ Data Cleaning
 
-- Data Cleaning
-- Helper Columns
-- Pivot Tables
+⬜ Create Pivot Tables
 
-### ⬜ Step 3 — Dashboard Visuals
+⬜ Create Pivot Charts
 
-- KPI Cards
-- Tables
-- Charts
+⬜ Build KPI Cards
 
-### ⬜ Step 4 — Interactive Dashboard
+⬜ Configure Slicers
 
-- Slicers
-- Dynamic Filtering
-- Final Formatting
+⬜ Dashboard Formatting
 
-### ⬜ Step 5 — Testing & GitHub
+⬜ Final Testing
 
-- Dashboard Testing
-- Documentation
-- Repository Cleanup
+⬜ Publish to GitHub
