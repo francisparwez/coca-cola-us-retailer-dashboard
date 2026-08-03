@@ -160,6 +160,25 @@ The dataset contains retailer transaction data including:
 
 ---
 
+### Stage 3 — Data Analysis (Part 1)
+
+- Created a dedicated **Analyse** worksheet for Pivot Tables.
+- Verified the dataset was already formatted as an Excel Table.
+- Built Pivot Tables to calculate dashboard KPI metrics:
+  - Total Sales
+  - Units Sold
+  - Average Price per Unit
+  - Operating Profit
+- Created a Pivot Table to analyse **Sales by Beverage Brand**.
+- Created a Pivot Table to analyse **Sales by Retailer**.
+- Created a Pivot Table for **Quarterly Sales and Operating Margin** analysis.
+- Changed **Price per Unit** from **Sum** to **Average**.
+- Changed **Operating Margin** from **Sum** to **Average**.
+- Configured the quarterly Pivot Table using **Tabular Form**.
+- Removed Pivot Table subtotals to improve dashboard readability.
+
+---
+
 ## Project Status
 
 ### ✅ Step 1 — Dashboard Structure
@@ -169,11 +188,15 @@ The dataset contains retailer transaction data including:
 - Report sections
 - KPI placeholders
 
-### ⬜ Step 2 — Data Analysis
+### 🟨 Step 2 — Data Analysis (In Progress)
 
-- Data Cleaning
-- Helper Columns
-- Pivot Tables
+- ✅ Data Validation
+- ⬜ Data Cleaning
+- ⬜ Helper Columns
+- ✅ KPI Pivot Table
+- ✅ Beverage Brand Pivot Table
+- ✅ Retailer Pivot Table
+- ✅ Quarterly Pivot Table
 
 ### ⬜ Step 3 — Dashboard Visuals
 
