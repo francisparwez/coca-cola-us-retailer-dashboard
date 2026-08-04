@@ -179,6 +179,16 @@ The dataset contains retailer transaction data including:
 
 ---
 
+### Stage 4 — Data Analysis (Part 2)
+
+- Prepared a separate chart data range by referencing the quarterly Pivot Table.
+- Created a clean dataset for the quarterly sales and operating margin chart.
+- Removed unnecessary zero values from the copied data.
+- Separated the reporting layer from the Pivot Table structure to simplify chart creation.
+- Completed the data preparation phase for dashboard visualisations.
+
+---
+
 ## Project Status
 
 ### ✅ Step 1 — Dashboard Structure
@@ -188,15 +198,14 @@ The dataset contains retailer transaction data including:
 - Report sections
 - KPI placeholders
 
-### 🟨 Step 2 — Data Analysis (In Progress)
+### ✅ Step 2 — Data Analysis
 
 - ✅ Data Validation
-- ⬜ Data Cleaning
-- ⬜ Helper Columns
 - ✅ KPI Pivot Table
 - ✅ Beverage Brand Pivot Table
 - ✅ Retailer Pivot Table
 - ✅ Quarterly Pivot Table
+- ✅ Chart Source Preparation
 
 ### ⬜ Step 3 — Dashboard Visuals
 
