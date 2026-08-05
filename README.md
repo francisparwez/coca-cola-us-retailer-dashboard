@@ -189,6 +189,17 @@ The dataset contains retailer transaction data including:
 
 ---
 
+### Stage 5 — Dashboard Visuals (Part 1)
+
+- Connected the **Sales by Beverage Brand** table to the Pivot Table data using cell references.
+- Calculated year-over-year sales variance using worksheet formulas.
+- Renamed **Grand Total** to **Total** for improved presentation.
+- Applied number formatting with thousand separators and zero decimal places.
+- Highlighted the total row using custom formatting and borders.
+- Began populating dashboard visuals while keeping calculations separate from the analytical layer.
+
+---
+
 ## Project Status
 
 ### ✅ Step 1 — Dashboard Structure
@@ -207,11 +218,12 @@ The dataset contains retailer transaction data including:
 - ✅ Quarterly Pivot Table
 - ✅ Chart Source Preparation
 
-### ⬜ Step 3 — Dashboard Visuals
+### 🟨 Step 3 — Dashboard Visuals (In Progress)
 
-- KPI Cards
-- Tables
-- Charts
+- ⬜ KPI Cards
+- ✅ Beverage Sales Table
+- ⬜ Retailer Sales Table
+- ⬜ Quarterly Chart
 
 ### ⬜ Step 4 — Interactive Dashboard
 
@@ -224,3 +236,10 @@ The dataset contains retailer transaction data including:
 - Dashboard Testing
 - Documentation
 - Repository Cleanup
+
+## Key Insights
+
+- Coca-Cola generated the highest total sales across both years.
+- Sales increased significantly from 2022 to 2023 for all beverage brands.
+- West Soda recorded the highest retailer sales.
+- Operating margin remained relatively stable while quarterly sales increased in 2023.
