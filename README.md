@@ -191,12 +191,14 @@ The dataset contains retailer transaction data including:
 
 ### Stage 5 — Dashboard Visuals (Part 1)
 
-- Connected the **Sales by Beverage Brand** table to the Pivot Table data using cell references.
+- Connected the **Sales by Beverage Brand** table to the Pivot Table data using worksheet references.
+- Connected the **Sales by Retailer** table to the Pivot Table data using worksheet references.
 - Calculated year-over-year sales variance using worksheet formulas.
 - Renamed **Grand Total** to **Total** for improved presentation.
 - Applied number formatting with thousand separators and zero decimal places.
-- Highlighted the total row using custom formatting and borders.
-- Began populating dashboard visuals while keeping calculations separate from the analytical layer.
+- Highlighted total rows using custom colours, borders and bold formatting.
+- Applied conditional formatting with green data bars to visually compare sales variance across brands and retailers.
+- Continued separating dashboard presentation from the underlying Pivot Table calculations.
 
 ---
 
@@ -222,7 +224,7 @@ The dataset contains retailer transaction data including:
 
 - ⬜ KPI Cards
 - ✅ Beverage Sales Table
-- ⬜ Retailer Sales Table
+- ✅ Retailer Sales Table
 - ⬜ Quarterly Chart
 
 ### ⬜ Step 4 — Interactive Dashboard
