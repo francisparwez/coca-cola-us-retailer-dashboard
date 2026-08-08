@@ -36,7 +36,6 @@ The dashboard summarizes the following business metrics:
 - Total Units Sold
 - Average Price per Unit
 - Total Operating Profit
-- Average Operating Margin
 
 ---
 
@@ -198,7 +197,16 @@ The dataset contains retailer transaction data including:
 - Applied number formatting with thousand separators and zero decimal places.
 - Highlighted total rows using custom colours, borders and bold formatting.
 - Applied conditional formatting with green data bars to visually compare sales variance across brands and retailers.
-- Continued separating dashboard presentation from the underlying Pivot Table calculations.
+- Created four KPI cards for:
+  - Total Sales
+  - Units Sold
+  - Average Price per Unit
+  - Total Operating Profit
+- Added text boxes inside the KPI card shapes.
+- Linked each KPI textbox directly to the corresponding values in the **Analyse** worksheet.
+- Removed textbox fill colours and outlines to integrate the KPI values into the dashboard card design.
+- Applied consistent typography, alignment, sizing and formatting across the KPI cards.
+- Continued separating dashboard presentation from the underlying analytical layer.
 
 ---
 
@@ -222,7 +230,7 @@ The dataset contains retailer transaction data including:
 
 ### 🟨 Step 3 — Dashboard Visuals (In Progress)
 
-- ⬜ KPI Cards
+- ✅ KPI Cards
 - ✅ Beverage Sales Table
 - ✅ Retailer Sales Table
 - ⬜ Quarterly Chart
