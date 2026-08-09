@@ -210,6 +210,27 @@ The dataset contains retailer transaction data including:
 
 ---
 
+### Stage 5 — Dashboard Visuals (Part 2)
+
+- Created the quarterly chart source using the prepared data range from the **Analyse** worksheet.
+- Selected the quarterly sales and operating margin data for chart creation.
+- Inserted a **Clustered Column** chart to visualise quarterly sales.
+- Converted the chart into a **Combo Chart** by adding the operating margin as a line series.
+- Placed Operating Profit Margin on a **Secondary Axis** because it uses a different scale from sales.
+- Renamed the chart series:
+  - Sales
+  - Operating Profit Margin
+- Removed the default chart title because the dashboard already contains a dedicated section header.
+- Moved the completed chart from the **Analyse** worksheet to the **Dashboard** worksheet.
+- Formatted the sales axis using number formatting with thousand separators and zero decimal places.
+- Applied the dashboard dark blue colour `#032662` to the sales columns.
+- Formatted the Operating Profit Margin line using red `#C00000`.
+- Added white circular markers to the Operating Profit Margin line for improved visibility.
+- Applied a red 1pt border to the line markers.
+- Removed the chart background fill and border to integrate the visual with the dashboard design.
+
+---
+
 ## Project Status
 
 ### ✅ Step 1 — Dashboard Structure
@@ -233,7 +254,7 @@ The dataset contains retailer transaction data including:
 - ✅ KPI Cards
 - ✅ Beverage Sales Table
 - ✅ Retailer Sales Table
-- ⬜ Quarterly Chart
+- ✅ Quarterly Sales & Operating Margin Chart
 
 ### ⬜ Step 4 — Interactive Dashboard
 
