@@ -231,6 +231,21 @@ The dataset contains retailer transaction data including:
 
 ---
 
+### Stage 6 — Interactive Dashboard
+
+- Created a **Region** slicer from the Pivot Table analysis.
+- Moved the Region slicer to the **Dashboard** worksheet.
+- Connected the Region slicer to the relevant Pivot Tables using **Filter Connections**.
+- Created a **Years (Invoice Date)** slicer for year-based filtering.
+- Configured the Year slicer to display only available years with data.
+- Moved the Year slicer to the **Dashboard** worksheet.
+- Connected the Year slicer to the KPI Pivot Table.
+- Positioned both slicers within the dashboard navigation panel.
+- Added a **Last Update Jan 2024** label to the dashboard.
+- Completed the interactive filtering functionality of the dashboard.
+
+---
+
 ## Project Status
 
 ### ✅ Step 1 — Dashboard Structure
@@ -249,24 +264,19 @@ The dataset contains retailer transaction data including:
 - ✅ Quarterly Pivot Table
 - ✅ Chart Source Preparation
 
-### 🟨 Step 3 — Dashboard Visuals (In Progress)
+### ✅ Step 3 — Dashboard Visuals (In Progress)
 
 - ✅ KPI Cards
 - ✅ Beverage Sales Table
 - ✅ Retailer Sales Table
 - ✅ Quarterly Sales & Operating Margin Chart
 
-### ⬜ Step 4 — Interactive Dashboard
+### ✅ Step 4 — Interactive Dashboard (In Progress)
 
-- Slicers
-- Dynamic Filtering
-- Final Formatting
-
-### ⬜ Step 5 — Testing & GitHub
-
-- Dashboard Testing
-- Documentation
-- Repository Cleanup
+- ✅ Region Slicer
+- ✅ Year Slicer
+- ✅ Dynamic Filtering
+- ✅ Final Formatting
 
 ## Key Insights
 
