@@ -6,7 +6,7 @@ This project demonstrates how Excel can be used to transform raw transactional s
 
 ---
 
-## Dashboard Preview (So Far)
+## Dashboard Preview
 
 ![Dashboard](dashboard-preview.png)
 
